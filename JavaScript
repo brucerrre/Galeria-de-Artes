@@ -1,0 +1,19 @@
+// js/script.js
+
+// Lista de curiosidades para alternar
+const curiosidades = [
+    "Vincent van Gogh vendeu apenas uma única pintura registrada em vida: 'A Vinha Encarnada' (1880).",
+    "A 'Mona Lisa' de Leonardo da Vinci não tem sobrancelhas visíveis, um estilo ou efeito do tempo na pintura.",
+    "A palavra 'Museu' vem do grego 'Mouseion', que significa 'Templo das Musas'.",
+    "O quadro 'O Grito', de Edvard Munch, possui quatro versões diferentes criadas entre 1893 e 1910.",
+    "Tarsila do Amaral pintou o famoso 'Abaporu' em 1928 como um presente de aniversário para Oswald de Andrade."
+];
+
+// Seleciona um texto aleatório ao carregar a página
+window.addEventListener('DOMContentLoaded', () => {
+    const textoElemento = document.querySelector('.curiosity-text');
+    if (textoElemento) {
+        const indiceAleatorio = Math.floor(Math.random() * curiosidades.length);
+        textoElemento.innerHTML = `<strong>Você sabia?</strong> ${curiosidades[indiceAleatorio]}`;
+    }
+});

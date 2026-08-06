@@ -1,0 +1,13 @@
+meu-site-galeria/
+│
+├── index.html                  (Página Principal)
+├── html.origem                 (Página Origem)
+├── artistas.html               (Página Artistas)
+├── teorias.html                (Página Teorias)
+├── evolucao.html               (Página Evolução)
+├── inspiracoes.html            (Página Inspirações)
+├── artistas-brasileiros.html   (Página Artistas Brasileiros)
+├── artes-recentes.html         (Página Artes Recentes)
+│
+└── css/
+    └── style.css               (Estilo visual de todas as páginas)
