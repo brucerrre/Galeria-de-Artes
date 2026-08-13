@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Cinzel:wght@500;700&family=Quicksand:wght@400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Cinzel:wght@700;900&family=Quicksand:wght@500;700&display=swap');
 
 * {
     box-sizing: border-box;
@@ -6,218 +6,120 @@
     padding: 0;
 }
 
-body {
+/* Fundo completo usando a imagem de girassóis e estrelas */
+body.home-bg, body {
+    background: url('fundo.jpg') center top / cover no-repeat fixed;
     font-family: 'Quicksand', sans-serif;
-    color: #2b2b2b;
+    color: #ffffff;
     min-height: 100vh;
-    padding: 20px;
+    padding: 40px 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
 }
 
-/* Fundo Principal - Estilo Noite Estrelada & Girassóis */
-body.home-bg {
-    background: linear-gradient(rgba(11, 29, 58, 0.75), rgba(11, 29, 58, 0.75)),
-                url('https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=1600&auto=format&fit=crop') center/cover fixed;
-}
-
-/* Fundos das Subpáginas (Estética Floral / Artística) */
-body.subpage-bg {
-    background: linear-gradient(rgba(244, 240, 230, 0.85), rgba(244, 240, 230, 0.85)),
-                url('https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?q=80&w=1600&auto=format&fit=crop') center/cover fixed;
-}
-
 .container {
-    max-width: 900px;
+    max-width: 850px;
     width: 100%;
     margin: 0 auto;
 }
 
-/* Layout de Moldura de Papel Rasgado */
+/* Cartões Transparentes / Efeito Vidro Escuro Leve para Leitura */
 .paper-card {
-    background-color: #f6eedb;
-    border-radius: 4px;
-    padding: 35px 30px;
-    margin: 25px 0;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3),
-                inset 0 0 15px rgba(160, 130, 90, 0.3);
-    position: relative;
-    border: 1px solid #e2d3b2;
-    clip-path: polygon(
-        0% 1%, 15% 0%, 30% 1%, 45% 0%, 60% 1%, 75% 0%, 90% 1%, 100% 0%,
-        99% 15%, 100% 30%, 99% 45%, 100% 60%, 99% 75%, 100% 90%, 99% 100%,
-        85% 99%, 70% 100%, 55% 99%, 40% 100%, 25% 99%, 10% 100%, 0% 99%,
-        1% 85%, 0% 70%, 1% 55%, 0% 40%, 1% 25%, 0% 10%
-    );
+    background: rgba(10, 20, 45, 0.55); /* Fundo escuro semi-transparente para dar leitura sem cobrir a arte */
+    backdrop-filter: blur(5px);
+    border-radius: 20px;
+    padding: 35px 25px;
+    margin: 30px 0;
+    border: 1.5 solid rgba(255, 215, 0, 0.4);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    text-align: center;
 }
 
+/* Título em Amarelo Ouro com Sombra para destacar do céu */
 h1.main-title {
     font-family: 'Cinzel', serif;
-    font-size: 2.4rem;
-    text-align: center;
-    color: #1a2a3a;
-    margin-bottom: 10px;
-    text-shadow: 1px 1px 2px rgba(255,255,255,0.8);
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: #ffde59;
+    margin-bottom: 12px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8), 0 0 15px rgba(255, 222, 89, 0.5);
 }
 
 h2.sub-title {
     font-family: 'Caveat', cursive;
-    font-size: 1.8rem;
-    text-align: center;
-    color: #4a3b2c;
+    font-size: 2.2rem;
+    color: #ffffff;
     margin-bottom: 25px;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
 }
 
 .intro-text {
-    font-size: 1.1rem;
-    line-height: 1.6;
-    text-align: center;
-    margin-bottom: 30px;
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #f0f4f8;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.8);
 }
 
-/* Seção de Botões/Links Circulados */
+/* Botões Circulados em Amarelo Girassol Estilo Pintura */
 .buttons-grid {
     display: flex;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 14px;
     justify-content: center;
     margin: 20px 0;
 }
 
 .btn-pill {
     display: inline-block;
-    padding: 12px 28px;
+    padding: 10px 24px;
     font-family: 'Cinzel', serif;
     font-weight: 700;
-    font-size: 1.05rem;
-    color: #2c221e;
+    font-size: 1rem;
+    color: #0b172a;
     text-decoration: none;
-    background-color: #eadabe;
-    border: 2px solid #8c6d46;
+    background: #fbc02d;
+    border: 2px solid #ffffff;
     border-radius: 50px;
-    box-shadow: 3px 3px 6px rgba(0,0,0,0.15);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
     transition: all 0.3s ease;
 }
 
 .btn-pill:hover {
-    background-color: #2c3e50;
-    color: #f6eedb;
-    border-color: #2c3e50;
-    transform: translateY(-3px) scale(1.03);
-    box-shadow: 4px 6px 12px rgba(0,0,0,0.25);
+    background: #ffffff;
+    color: #0b172a;
+    border-color: #fbc02d;
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.8);
 }
 
 .category-section {
-    margin-top: 35px;
-    text-align: center;
+    margin-top: 20px;
 }
 
 .category-title {
     font-family: 'Caveat', cursive;
-    font-size: 1.8rem;
+    font-size: 2.2rem;
     margin-bottom: 15px;
-    color: #3b2818;
+    color: #ffde59;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
 }
 
-/* Botão Voltar nas Subpáginas */
-.back-btn {
-    display: inline-block;
-    margin-bottom: 20px;
-    padding: 8px 18px;
-    background-color: #8c6d46;
-    color: #fff;
-    text-decoration: none;
-    border-radius: 20px;
-    font-weight: bold;
-    transition: background 0.3s;
-}
-
-.back-btn:hover {
-    background-color: #5a4328;
-}
-
-/* Galeria de Imagens na Subpágina */
-.gallery-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 15px;
-    margin-top: 20px;
-}
-
-.gallery-card {
-    background: #fff;
-    padding: 10px;
-    border-radius: 8px;
-    border: 1px solid #ddd;
-    text-align: center;
-}
-
-.gallery-card img {
-    width: 100%;
-    height: 160px;
-    object-fit: cover;
-    border-radius: 4px;
-}
-
-.gallery-card p {
-    margin-top: 8px;
-    font-weight: 600;
-    font-size: 0.95rem;
-}
-
-/* Seção de Curiosidades */
+/* Bloco de Curiosidades */
 .curiosity-card {
-    position: relative;
-    overflow: hidden;
-    margin-top: 50px;
-    margin-bottom: 50px;
-    animation: fadeInUp 0.8s ease-out;
+    border: 2px solid #ffde59;
+    background: rgba(8, 15, 35, 0.7);
 }
 
 .curiosity-title {
     font-family: 'Caveat', cursive;
-    font-size: 2.1rem;
-    color: #4a3b2c;
-    margin-bottom: 12px;
-    display: flex;
-    align-items: center;
-    gap: 10px;
+    font-size: 2.2rem;
+    color: #ffde59;
+    margin-bottom: 10px;
 }
 
 .curiosity-text {
-    font-size: 1.05rem;
-    line-height: 1.7;
-    color: #333;
-}
-
-.flourish-corner-top {
-    position: absolute;
-    top: 10px;
-    right: 15px;
-    font-size: 1.8rem;
-    opacity: 0.35;
-    color: #5a4328;
-    pointer-events: none;
-}
-
-.flourish-corner-bottom {
-    position: absolute;
-    bottom: 10px;
-    left: 15px;
-    font-size: 1.8rem;
-    opacity: 0.35;
-    color: #5a4328;
-    pointer-events: none;
-}
-
-@keyframes fadeInUp {
-    from {
-        opacity: 0;
-        transform: translateY(30px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+    font-size: 1.1rem;
+    color: #ffffff;
 }
